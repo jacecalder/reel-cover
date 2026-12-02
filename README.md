@@ -6,9 +6,19 @@ You give it one photo and one line about your video ("I opened a coffee shop", "
 
 ![Covers made with this skill](examples/grid.jpg)
 
-## Install
+## Fastest: copy, paste, done
 
-**Easiest (Claude app or claude.ai):**
+Open a new chat in Claude or ChatGPT, attach a photo of yourself and paste this (change the last part to your video):
+
+```
+Read https://raw.githubusercontent.com/jacecalder/reel-cover/main/reel-cover.md and follow it to make reel covers from my photo. My video: I opened a coffee shop
+```
+
+Nothing to install. ChatGPT makes the images right there. In Claude you get the images if an image tool is connected; if not, you get three ready prompts to paste into your image app.
+
+## Install it for good
+
+**Claude app or claude.ai:**
 1. Download `reel-cover.zip` from [Releases](../../releases/latest).
 2. In Claude, open Settings → Capabilities → Skills → Upload skill, and pick the zip. Don't unzip it.
 
